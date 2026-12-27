@@ -1,0 +1,37 @@
+body {
+  font-family: Georgia, serif;
+  margin: 15px;
+}
+.header {
+  display: block;
+  background-color: #2c3e50;
+  color: #f1c40f;
+  text-align: center;
+  padding: 10px;
+}
+.menu-inline a {
+  display: inline-block;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+  margin: 8px 4px 0 0;
+}
+.note {
+  display: inline;
+  color: #e74c3c;
+  margin-right: 6px;
+}
+.menu-float a {
+  float: left;
+  background-color: #27ae60;
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+  margin: 8px 6px 0 0;
+}
+.content {
+  clear: both;
+  padding-top: 12px;
+  color: #333;
+}
